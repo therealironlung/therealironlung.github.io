@@ -16,7 +16,9 @@
   .page { display:none; width:100%; max-width:800px; }
   .page.show { display:block; }
   #home { text-align:center; max-width:none; }
-  #home h1 { font-size:clamp(2rem, 7vw, 5rem); letter-spacing:.08em; }
+  #home h1 { display:inline-block; text-align:left; font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; font-weight:700; font-size:clamp(2rem, 7vw, 5rem); line-height:1.7; letter-spacing:0; }
+  #home h1 span { display:block; }
+  #home h1 .l2 { margin-left:2em; }
   h2 { color:var(--accent); margin-bottom:1rem; letter-spacing:.1em; }
   p { color:var(--muted); line-height:1.6; margin-bottom:1rem; }
   .btn { display:inline-block; background:var(--accent); color:#fff; padding:.7rem 1.2rem; border-radius:6px; text-decoration:none; font-weight:bold; }
@@ -35,7 +37,7 @@
 
 <main>
   <section id="home" class="page">
-    <h1>THE REAL IRON LUNG</h1>
+    <h1><span class="l1">THE REAL</span><span class="l2">IRON LUNG</span></h1>
   </section>
 
   <section id="cad" class="page">
@@ -46,13 +48,13 @@
 
   <section id="code" class="page">
     <h2>CODE</h2>
-    <p>Arduino code for the machine, using an Arduino Giga.</p>
+    <p>Arduino code for the machine, including <code>RUN_and_Calibration_Combined.ino</code>.</p>
     <a class="btn" href="files/programs.zip" download>Download programs</a>
   </section>
 
   <section id="documentation" class="page">
     <h2>DOCUMENTATION</h2>
-    <p>Setup and operating instructions.</p>
+    <p>Setup, calibration, and operating instructions.</p>
     <a class="btn" href="files/documentation.docx" download>Download documentation</a>
   </section>
 </main>
